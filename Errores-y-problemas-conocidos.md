@@ -4,7 +4,7 @@ En esta página recopilaremos algunos errores y problemas conocidos para el uso 
 
 ## El Script de login que creé con Katalon recorder no me funciona (o tengo problemas con la automatización de la pulsación de enlaces en general)
 
-Si estáis usando el google chrome driver, es posible que tengáis problemas con algunos selectores generados por Katalon Recorder. Concretamente, los  selectores que buscan por texto (usando el selector del tipo By.linkText("Login")), deben sustituirse por un selector basado en texto un poco más específico (concretamente By.xpath("//a[contains(text(),'Login')]")) pero que en realidad representa lo mismo. Parece que la búsqueda de enlace por texto a secas y directa no funciona con este driver.
+Si estáis usando el google chrome driver, es posible que tengáis problemas con algunos selectores generados por Katalon Recorder. Concretamente, los  selectores que buscan por texto (usando el selector del tipo `By.linkText("Login")`), deben sustituirse por un selector basado en texto un poco más específico (concretamente `By.xpath("//a[contains(text(),'Login')]")`) pero que en realidad representa lo mismo. Parece que la búsqueda de enlace por texto a secas y directa no funciona bien con este driver.
 
 ## He  integrado la API de Gmail (u otra API de google) y el gecko driver ha dejado de funcionar
 
