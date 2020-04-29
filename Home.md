@@ -1,1 +1,1 @@
-Welcome to the spring-petclinic wiki!
+The goal of this wiki is to provide additional information concerning the example project and issues related to it. You can find all pages in the sidebar on the right-hand side of this page.
