@@ -1,6 +1,7 @@
 En esta página recopilaremos algunos errores y problemas conocidos para el uso de las herramientas y tecnologías propuestas en la asignatura.
 
-# Katalon Recorder, y Selenium
+
+# Pruebas de interfaz de usuario con Katalon Recorder y Selenium
 
 ## El Script de login que creé con Katalon recorder no me funciona (o tengo problemas con la automatización de la pulsación de enlaces en general)
 
@@ -21,6 +22,12 @@ Lo que le sucede es que hay una incompatibilidad con la versión de guava que ut
     </exclusions>
     ...
 ```
+## Mis pruebas de interfaz de usuario interfieren unas con otras (afectan a la BD y cambian los resultados de otras pruebas)
+
+En general, las pruebas del mismo tipo (como pruebas de interfaz de usuario, las pruebas E2E de controlladores, o las pruebas de servicios) se ejecutan normalmente en un mismo contexto por cada tipo (arrancando y parando una sola vez la aplicación para ejecutar todas las pruebas de cada tipo) para acelerar el proceso de pruebas. Esto tiene como consecuencia que si no declaramos como transaccionales los métodos designados con ```@Test``` (usando la anotación ```@Transactional``` en los métodos o en la clase), los cambios realizados en una prueba puedan afectar a las otras. La única excepción son las pruebas anotadas con ```@DataJpaTest``` que son transaccionales por defecto. 
+
+Para evitar esto en el caso de las pruebas de interfaz de usuario se recomienda usar la anotación ```@DirtiesContext``` en cada clase de manera que el contexto se reinicie para cada clase de pruebas de interfaz (arrancando y parando la aplicación para cada prueba). Es importante tener en cuenta que esto aumenta aún más el tiempo de ejecución de este tipo de pruebas. 
+
 
 # Conexión a MySQL y ejecución de tests de integración con BD
 
