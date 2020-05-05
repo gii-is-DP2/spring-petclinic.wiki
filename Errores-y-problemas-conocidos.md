@@ -28,6 +28,10 @@ En general, las pruebas del mismo tipo (como pruebas de interfaz de usuario, las
 
 Para evitar esto en el caso de las pruebas de interfaz de usuario se recomienda usar la anotación ```@DirtiesContext``` en cada clase de manera que el contexto se reinicie para cada clase de pruebas de interfaz (arrancando y parando la aplicación para cada prueba). Es importante tener en cuenta que esto aumenta aún más el tiempo de ejecución de este tipo de pruebas. 
 
+## Selenium no es capaz de encontrar el driver a pesar de que he puesto la variable de entorno en el sistema
+En algunos casos (especialmente en sistemas Windows), el sistema no es capaz de enlazar la variable de entorno para cargar el driver, puedes solucionarlo con la siguiente instrucción:
+
+``` System.setProperty("webdriver.gecko.driver", System.getenv("webdriver.gecko.driver")) ```
 
 # Conexión a MySQL y ejecución de tests de integración con BD
 
