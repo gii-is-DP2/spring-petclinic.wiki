@@ -81,3 +81,8 @@ Este es un síntoma derivado de un error subyacente. Probablemente vuestro códi
 ## Problema derivado de usar Lombok
 
 Las versiones usadas de Lombok tienen un bug conocido al generar el método toString() de una entidad que tenga relaciones múltiples. Dicho bug hace que no se puedan mapear bien las propiedades que tiene que usar para generar el String. Un posible "workaround" propuesto por uno de los grupos de la asignatura ha sido utilizar @ToString.Exclude en las propiedades de la entidad que daban dicho conflicto.
+
+## Problemas de compatibilidades entre dependencias
+
+Es posible que entre las distintas dependencias que tengáis que usar en vuestro proyecto surja algún problema de compatibilidad con las últimas versiones de los componentes y habría que resolverlos de manera particular. 
+Por ejemplo, la versión 4.3 de RestAssured tiene una incompatibilidad reportada por otros usuarios de dicha dependencia.El "workaround" propuesto fue cambiar a una versión anterior para que todo funcionase correctamente.
