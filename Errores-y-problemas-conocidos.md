@@ -75,3 +75,9 @@ Para los que no os queráis complicar, si no habéis modificado los ficheros `ap
 ## Travis falla porque indica que estoy generando demasiado log
 
 Este es un síntoma derivado de un error subyacente. Probablemente vuestro código está generando muchos errores con trazas de excepciones extremadamente largas, y llega un momento en el que Travis decide cortar el log. Deben centrarse en arreglar el error que indican las excepciones, esto resolverá también el problema de log excesivo.
+
+# Generales de Programación
+
+## Problema derivado de usar Lombok
+
+Las versiones usadas de Lombok tienen un bug conocido al generar el método toString() de una entidad que tenga relaciones múltiples. Dicho bug hace que no se puedan mapear bien las propiedades que tiene que usar para generar el String. Un posible "workaround" propuesto por uno de los grupos de la asignatura ha sido utilizar @ToString.Exclude en las propiedades de la entidad que daban dicho conflicto.
