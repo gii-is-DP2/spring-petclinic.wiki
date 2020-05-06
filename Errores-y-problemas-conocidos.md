@@ -85,4 +85,4 @@ Las versiones usadas de Lombok tienen un bug conocido al generar el método toSt
 ## Problemas de compatibilidades entre dependencias
 
 Es posible que entre las distintas dependencias que tengáis que usar en vuestro proyecto surja algún problema de compatibilidad con las últimas versiones de los componentes y habría que resolverlos de manera particular. 
-Por ejemplo, la versión 4.3 de RestAssured tiene una incompatibilidad reportada por otros usuarios de dicha dependencia.El "workaround" propuesto fue cambiar a una versión anterior para que todo funcionase correctamente.
+Por ejemplo, la versión 4.3 de RestAssured tiene una incompatibilidad reportada por otros usuarios de dicha dependencia. En este caso, el "workaround" propuesto ha sido cambiar a una versión anterior de RestAssured para que todo funcionase correctamente.
